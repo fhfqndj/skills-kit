@@ -1,6 +1,6 @@
 ---
 name: skill-library-maintenance
-description: "Открывать, когда правится библиотека навыков."
+description: "Открывать, когда создаётся или правится навык в библиотеке."
 version: 1.4.0
 author: fhfqndj
 license: MIT
