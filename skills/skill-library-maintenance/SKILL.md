@@ -1,7 +1,7 @@
 ---
 name: skill-library-maintenance
 description: "Открывать, когда создаётся или правится навык в библиотеке."
-version: 1.4.0
+version: 1.4.1
 author: fhfqndj
 license: MIT
 platforms: [linux, macos, windows]
